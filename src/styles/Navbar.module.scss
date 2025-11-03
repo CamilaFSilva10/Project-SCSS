@@ -1,0 +1,21 @@
+@use "breakpoints";
+@use "mixins";
+
+.container{
+    user-select: none;
+    height: 100vh;
+    overflow-y: scroll;
+    width: max-content;
+    @include mixins.HideScrollbar;
+    @media screen and (max-width: breakpoints.$laptop) {
+        display: none;
+    }
+}
+
+.nav{
+    ul{
+        li:first-child{
+            margin-top: 0.8rem;
+        }
+    }
+}

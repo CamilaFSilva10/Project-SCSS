@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.6;
+    list-style: none;
+    text-decoration: none;
+}
+
+html, 
+body {
+    overflow: hidden;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--black);
+}
+
+.App{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    overflow: hidden;
+    background: var(--black);
+}
+
+::-webkit-scrollbar{
+    width: 0.5rem;
+}
+
+::-webkit-scrollbar-track{
+    background: var(--dark-gray);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background: var(--gray);
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: var(--light-gray);
+}
+
+:root{
+    scrollbar-width: thin !important;
+    scrollbar-color: var(--gray) var(--dark-gray) !important;
+    --gray: rgb(160, 161, 162);
+    --light-gray: rgb(240, 240, 240);
+    --dark-gray: rgb(100, 100, 100);
+    --black: rgb(20, 20, 20);
+    --blue: rgb(0, 150, 255);
+    --dark-blue: rgb(0, 100, 200);
+    --white: rgb(255, 255, 255);
+    --text-color: rgb(50, 50, 50);
+}
+
+@media screen and (max-width: 1200px){
+    ::-webkit-scrollbar{
+        width: 0.4rem;
+    }
+
+    :root{
+        position: relative;
+    }
+}
